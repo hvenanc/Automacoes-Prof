@@ -7,7 +7,7 @@ test('lista os alunos da página salva e salva somente os selecionados após cad
   const dom = new JSDOM(fs.readFileSync('SIG - SECRETARIA_files-menção/SIG - SECRETARIA.html', 'utf8'), { runScripts: 'outside-only' });
   try {
     const { document } = dom.window;
-    dom.window.eval(fs.readFileSync('extensao-frequencia-sig/mentions.js', 'utf8'));
+    dom.window.eval(fs.readFileSync('extensao-mencao-final/mentions.js', 'utf8'));
     const ui = document.querySelector('#sig-mencoes-extension').shadowRoot;
     const checks = [...ui.querySelectorAll('#list input')];
     assert.equal(checks.length, 30);
