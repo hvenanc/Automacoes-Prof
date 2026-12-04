@@ -179,3 +179,9 @@ O pacote inclui apenas os arquivos da extensão e seu manual. Não inclui os tes
 A extensão solicita apenas `activeTab` e `scripting` para atuar na aba em que o usuário clica no ícone. Não armazena nomes ou matrículas nem envia dados a serviços externos. O preenchimento e o salvamento usam os controles da própria página, sem chamadas diretas à API do SIG.
 
 Para o manual distribuído junto da extensão, consulte [extensao-frequencia-sig/README.md](extensao-frequencia-sig/README.md).
+
+## Menção final
+
+Abra **Menção Final** no diário e clique no ícone da extensão. O painel lista os alunos carregados pelo SIG. Se alterar os filtros da página, clique em **Atualizar**. Selecione os alunos, escreva o feedback (até 600 caracteres) e escolha a menção ou mantenha a menção atual de cada aluno.
+
+Clique em **Preencher e salvar selecionados**. O feedback será escolhido conforme a situação exibida ao lado do nome do aluno, mesmo quando o professor escolhe outra menção final, com textos separados para Desenvolvida e Não Desenvolvida. Para aprovação com frequência insuficiente, preencha também a justificativa. A extensão seleciona Aprovado para Desenvolvida e Reprovado para Não Desenvolvida no modal do SIG e salva a justificativa de aprovação quando solicitada. O painel aguarda a confirmação do SIG a cada salvamento e desmarca quem já foi confirmado. Se o SIG solicitar uma justificativa ou interromper o salvamento, confira o cadastro indicado antes de retomar.

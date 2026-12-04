@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "SIG • Frequência e menções",
+  "version": "1.4.2",
+  "description": "Preenche frequência, calcula presença e registra menções finais com feedback para os alunos selecionados no SIG Senac.",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_title": "Abrir preenchimento do SIG" },
+  "background": { "service_worker": "background.js" }
+}
