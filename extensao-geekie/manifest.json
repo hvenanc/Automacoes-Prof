@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Geekie One · Relatório de entregas",
+  "version": "1.0.6",
+  "description": "Consolida as entregas das atividades encerradas da turma aberta.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_title": "Gerar relatório da turma"},
+  "background": {"service_worker": "iniciar.js"}
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><title>Relatório de entregas</title>
+<style>
+body{font:16px system-ui;color:#18313a;background:#f7faf9;max-width:820px;margin:5vh auto;padding:0 24px}
+table{width:100%;border-collapse:collapse;background:white}td,th{padding:10px 15px;border-bottom:1px solid #cbdad7;text-align:left}td:nth-child(n+2){font-variant-numeric:tabular-nums}
+button,select{padding:9px 16px;margin:0 8px 16px 0;cursor:pointer}
+td{vertical-align:top}details{margin-top:5px;font-size:.9em}summary{cursor:pointer;color:#145952}details ul{padding-left:22px;margin:8px 0}details li{margin:4px 0}
+</style>
+<h1>Entregas da turma</h1><p id="estado" role="status">Consultando atividades encerradas…</p>
+<label id="controle-ordem" hidden>Ordenar por
+<select id="ordem">
+  <option value="nome">Nome (A–Z)</option>
+  <option value="sim-desc" selected>Mais atividades realizadas</option>
+  <option value="sim-asc">Menos atividades realizadas</option>
+  <option value="nao-desc">Mais atividades não realizadas</option>
+  <option value="nao-asc">Menos atividades não realizadas</option>
+  <option value="avaliacoes-desc">Mais avaliações realizadas</option>
+  <option value="avaliacoes-asc">Menos avaliações realizadas</option>
+</select></label>
+<button id="csv" hidden>Baixar CSV</button><button id="repetir" hidden>Tentar novamente</button>
+<table hidden><thead><tr><th>Posição</th><th>Estudante</th><th>Realizadas</th><th>Não realizadas</th><th>Avaliações realizadas</th></tr></thead><tbody></tbody></table>
+<script src="coleta.js"></script><script src="relatorio.js"></script></html>
